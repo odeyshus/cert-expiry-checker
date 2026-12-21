@@ -77,15 +77,20 @@ The exit code is `0` when every site is `OK`, and `1` when a site needs attentio
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[sites.txt] --> B[Connect on port 443]
-    B -->|no answer| F[FAILED<br/>could not connect]
-    B --> C{Certificate valid?}
-    C -->|no| G[FAILED<br/>bad certificate]
-    C -->|yes| D{More than<br/>21 days left?}
-    D -->|yes| E[OK]
-    D -->|no| H[SOON]
+```text
+sites.txt
+    │
+    ▼
+Connect on port 443 ───── no answer ──► FAILED  could not connect
+    │
+    ▼
+Certificate valid? ────── no ─────────► FAILED  bad certificate
+    │ yes
+    ▼
+More than 21 days left? ─ no ─────────► SOON
+    │ yes
+    ▼
+    OK
 ```
 
 ### Key decisions
