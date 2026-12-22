@@ -6,6 +6,7 @@
 ![Platform](https://img.shields.io/badge/Tested_on-Windows_11-0078D4)
 ![Dependencies](https://img.shields.io/badge/Dependencies-none-2ea44f)
 ![Tests](https://img.shields.io/badge/Tests-10_offline-2ea44f)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 A small Python tool that connects to each website on your list, checks its security certificate and tells you how many days are left. Run it by hand, or let Windows run it every morning.
 
@@ -154,6 +155,12 @@ To check the tests themselves, I planted three bugs in copies of the code: warni
 
 ---
 
+## Status
+
+Finished. Version 1.0.0 is released, and the daily check first ran by itself on 22 December 2026.
+
+---
+
 ## Known limitations
 
 - It does not send an email or show a pop-up. You read `last_result.txt`.
@@ -170,3 +177,10 @@ To check the tests themselves, I planted three bugs in copies of the code: warni
 | `check_certs.py` | The tool |
 | `sites.txt` | The websites to check |
 | `test_check_certs.py` | The tests |
+| `LICENSE` | The MIT licence |
+
+---
+
+## License
+
+MIT. You may use, change and share this code. See [LICENSE](LICENSE).
