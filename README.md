@@ -177,7 +177,16 @@ Finished. Version 1.0.0 is released, and the daily check first ran by itself on 
 | `check_certs.py` | The tool |
 | `sites.txt` | The websites to check |
 | `test_check_certs.py` | The tests |
+| `CONTRIBUTING.md` | How to help |
 | `LICENSE` | The MIT licence |
+
+---
+
+## Contributing
+
+Contributions are welcome, from bug reports to pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help.
+
+[Report a problem or suggest an idea](https://github.com/odeyshus/cert-expiry-checker/issues/new)
 
 ---
 
